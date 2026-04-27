@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Junyoung Jung Portfolio</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Marked.js -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500&family=Playfair+Display:italic,wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background-color: #ffffff;
+            color: #111;
+            line-height: 1.6;
+        }
+        .serif {
+            font-family: 'Playfair Display', serif;
+        }
+        /* Markdown Content Styling (Main Page) */
+        #portfolio-content h2 {
+            font-size: 1.25rem;
+            font-weight: 500;
+            letter-spacing: 0.05em;
+            margin-top: 5rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+        }
+        #portfolio-content p {
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: 2rem;
+            max-width: 600px;
+        }
+        @media (min-width: 768px) {
+            #portfolio-content h2 {
+                margin-top: 8rem;
+            }
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        .view-section {
+            display: none;
+            opacity: 0;
+            transition: opacity 0.3s ease-in-out;
+        }
+        .view-section.active {
+            display: block;
+            opacity: 1;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: .5; }
+        }
+        .animate-pulse-fast {
+            animation: pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+    </style>
+</head>
+<body class="selection:bg-black selection:text-white">
+
+    <!-- Sidebar/Nav -->
+    <nav class="fixed top-0 left-0 w-full md:w-64 py-4 px-6 md:p-8 z-40 bg-white/95 backdrop-blur-md md:bg-transparent border-b border-gray-100 md:border-none flex flex-row md:flex-col justify-between items-center md:items-start md:h-screen transition-all">
+        <h1 class="text-lg md:text-2xl font-bold tracking-tighter md:mb-10 cursor-pointer uppercase shrink-0">
+            <a href="#" onclick="goHome(event)">Junyoung Jung</a>
+        </h1>
+        <ul id="nav-menu" class="flex flex-row space-x-4 md:space-x-0 md:flex-col md:space-y-4 text-[10px] md:text-sm tracking-widest text-gray-400">
+            <li><a href="#" onclick="goHome(event)" class="hover:text-black transition">WORKS</a></li>
+            <li><a href="#about" onclick="goHome(event)" class="hover:text-black transition nav-about">ABOUT</a></li>
+            <li class="hidden md:block"><a href="#contact" onclick="goHome(event)" class="hover:text-black transition nav-contact">CONTACT</a></li>
+        </ul>
+        <div class="hidden md:block text-[10px] text-gray-400 tracking-widest uppercase">
+            &copy; JUNYOUNG JUNG. All rights reserved.
+        </div>
+    </nav>
+
+    <!-- VIEW 1: MAIN PORTFOLIO LIST -->
+    <main id="view-main" class="view-section active md:ml-64 p-6 md:p-8 pt-24 md:pt-16">
+        <div id="portfolio" class="max-w-7xl mx-auto">
+            <div id="loading-indicator" class="py-20 text-center text-gray-400 text-sm tracking-widest">
+                LOADING WORKS...
+            </div>
+            <div id="portfolio-content">
+                <!-- Main gallery grid will be injected here -->
+            </div>
+        </div>
+
+        <!-- Footer / About Section -->
+        <section id="about" class="max-w-7xl mx-auto pt-16 md:pt-20 border-t border-gray-100 mt-10 md:mt-20 pb-20">
+            <div class="grid md:grid-cols-2 gap-12 md:gap-20">
+                <div>
+                    <h2 class="text-sm font-bold tracking-[0.2em] mb-6 md:mb-8">ABOUT</h2>
+                    <p class="text-base md:text-lg leading-relaxed font-light break-keep">
+                        차량전장 SW플랫폼 개발자로 일하며 치열한 논리의 세계에 몸담고 있지만, 카메라를 드는 순간만큼은 가장 사적이고 따뜻한 관계의 온도를 채집합니다.<br>
+                        인스타그램(@on.time_jungsee)을 통해 아내와 아이, 그리고 일상의 틈을 기록한 사진과 글을 연재하고 있습니다.<br>
+                        코드로 단단한 시스템을 구축하는 본업의 세계에서 잠시 벗어나, 렌즈 너머로는 지극히 개인적이고 감성적인 ‘가족의 서사’를 담담하게 포착합니다.
+                        <br>
+                        <br>
+                        While my career as an automotive software developer roots me in a world of strict logic, picking up a camera allows me to capture the intimate warmth of relationships.<br>
+                        On my Instagram (@on.time_jungsee), I share an ongoing visual diary of my wife, my child, and the gentle moments of our everyday routines.<br>
+                        Taking a step back from building robust systems with code, I use my lens to quietly frame the deeply personal and emotional 'narrative of family.'<br>
+                    </p>
+                </div>
+                <div id="contact">
+                    <h2 class="text-sm font-bold tracking-[0.2em] mb-6 md:mb-8">CONTACT</h2>
+                    <p class="text-gray-500 mb-2 text-sm md:text-base">Instagram — <a href="https://www.instagram.com/on.time_jungsee" target="_blank" rel="noopener noreferrer" class="hover:text-black transition underline decoration-gray-300 underline-offset-4">@on.time_jungsee</a></p>
+                    <p class="text-gray-500 mb-2 text-sm md:text-base">Email — jjy920517@gmail.com</p>
+                    <p class="text-gray-500 text-sm md:text-base">Seoul, South Korea</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- VIEW 2: WORK DETAIL PAGE -->
+    <main id="view-detail" class="view-section md:ml-64 p-6 md:p-8 pt-24 md:pt-16 min-h-screen bg-white">
+        <div class="max-w-6xl mx-auto">
+            <!-- Back Button -->
+            <button onclick="goHome(event)" class="group flex items-center text-sm tracking-widest text-gray-400 hover:text-black transition mb-12">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2 transform group-hover:-translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+                </svg>
+                BACK TO WORKS
+            </button>
+            
+            <!-- Detail Content (Title & Description) -->
+            <div id="detail-header" class="mb-10 pb-10 border-b border-gray-200"></div>
+            
+            <!-- Detail Image Gallery (Grid) -->
+            <div id="detail-gallery" class="grid grid-cols-3 gap-2 md:gap-4">
+                <!-- Images will be injected here -->
+            </div>
+            
+            <div class="mt-20 pt-10 border-t border-gray-100 flex justify-between">
+                <button onclick="goHome(event)" class="text-sm font-bold tracking-widest hover:text-gray-500 transition">BACK TO LIST</button>
+                <button onclick="window.scrollTo(0,0)" class="text-sm font-bold tracking-widest hover:text-gray-500 transition">BACK TO TOP</button>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        let worksData = [];
+
+        // 라우팅 (페이지 전환) 처리
+        function handleRoute() {
+            const hash = window.location.hash;
+            const viewMain = document.getElementById('view-main');
+            const viewDetail = document.getElementById('view-detail');
+            const navAbout = document.querySelector('.nav-about');
+            const navContact = document.querySelector('.nav-contact');
+
+            viewMain.classList.remove('active');
+            viewDetail.classList.remove('active');
+            window.scrollTo(0, 0);
+
+            if (hash.startsWith('#work-')) {
+                const workId = parseInt(hash.replace('#work-', ''));
+                const work = worksData.find(w => w.id === workId);
+                
+                if (work) {
+                    renderDetailView(work);
+                    viewDetail.classList.add('active');
+                    navAbout.href = '#about';
+                    navContact.href = '#contact';
+                } else {
+                    goHome();
+                }
+            } else {
+                viewMain.classList.add('active');
+                if (hash === '#about' || hash === '#contact') {
+                    setTimeout(() => {
+                        const target = document.querySelector(hash);
+                        if(target) target.scrollIntoView({ behavior: 'smooth' });
+                    }, 100);
+                }
+            }
+        }
+
+        window.goHome = function(e) {
+            if(e) {
+                const href = e.currentTarget.getAttribute('href');
+                if(href === '#' || !href) {
+                    e.preventDefault();
+                    history.pushState('', document.title, window.location.pathname + window.location.search);
+                }
+            } else {
+                history.pushState('', document.title, window.location.pathname + window.location.search);
+            }
+            handleRoute();
+        }
+
+        // 상세 화면 렌더링 (Grid 레이아웃 적용)
+        function renderDetailView(work) {
+            const detailHeader = document.getElementById('detail-header');
+            const detailGallery = document.getElementById('detail-gallery');
+            
+            detailHeader.innerHTML = '';
+            detailGallery.innerHTML = '';
+
+            // 1. 헤더 (제목 및 설명) 렌더링
+            detailHeader.innerHTML = `
+                <h3 class="text-2xl md:text-4xl font-bold uppercase tracking-widest mb-2 md:mb-4 leading-snug">${work.titleHtml}</h3>
+                ${work.yearHtml ? `<div class="text-sm tracking-widest text-gray-400 mb-8 md:mb-10 uppercase">${work.yearHtml}</div>` : '<div class="mb-6 md:mb-8"></div>'}
+                ${work.descriptionHtml ? `<div class="text-base md:text-lg text-gray-600 leading-relaxed font-light break-keep space-y-4 max-w-3xl">${work.descriptionHtml}</div>` : ''}
+            `;
+
+            // 2. 갤러리 (이미지) 렌더링
+            if(work.images && work.images.length > 0) {
+                work.images.forEach(imgData => {
+                    const imgWrap = document.createElement('div');
+                    // 로딩 중에는 기본적으로 가로 전체(3칸)를 차지하게 두었다가,
+                    // 사진 로딩이 완료되면 비율에 맞게 칸 수를 조절합니다.
+                    imgWrap.className = 'w-full bg-gray-100 animate-pulse-fast col-span-3 transition-all duration-500 flex items-center justify-center';
+                    imgWrap.style.minHeight = '200px'; 
+
+                    const img = document.createElement('img');
+                    img.src = imgData.src;
+                    img.alt = imgData.alt;
+                    img.className = 'w-full h-auto opacity-0 transition-opacity duration-700 ease-in-out shadow-sm';
+                    img.loading = 'lazy'; 
+                    img.decoding = 'async'; 
+                    
+                    img.onload = () => {
+                        imgWrap.classList.remove('animate-pulse-fast');
+                        imgWrap.style.minHeight = 'auto'; 
+                        img.classList.remove('opacity-0');
+                        img.classList.add('opacity-100');
+
+                        // 가로 사진인지 세로 사진인지 판별
+                        const isLandscape = img.naturalWidth > img.naturalHeight;
+
+                        if (isLandscape) {
+                            // 가로 사진: 3칸이 아닌 '2칸'만 차지하도록 변경 (전체의 약 62~66%)
+                            imgWrap.classList.remove('col-span-3');
+                            imgWrap.classList.add('col-span-2');
+                        } else {
+                            // 세로 사진: 1칸만 차지하도록 설정 (전체의 약 31~33%)
+                            // 기기에 상관없이 3열 그리드에서 1칸씩 배치됨
+                            imgWrap.classList.remove('col-span-3');
+                        }
+                    };
+
+                    imgWrap.appendChild(img);
+                    detailGallery.appendChild(imgWrap);
+                });
+            } else {
+                 const emptyState = document.createElement('p');
+                 emptyState.className = 'text-gray-400 italic text-sm col-span-3';
+                 emptyState.innerText = "등록된 사진이 없습니다.";
+                 detailGallery.appendChild(emptyState);
+            }
+        }
+
+        // 마크다운 파일 불러오기 및 파싱
+        async function loadMarkdown() {
+            try {
+                let source = '';
+                try {
+                    // 실제 GitHub Pages 등 웹 서버 환경에서는 works.md를 정상적으로 불러옵니다.
+                    const response = await fetch('works.md');
+                    if (!response.ok) throw new Error('마크다운 파일을 찾을 수 없습니다.');
+                    source = await response.text();
+                } catch (fetchError) {
+                    console.warn('works.md 불러오기 실패 (현재 미리보기 환경용 샘플 데이터를 표시합니다):', fetchError);
+                    // 샌드박스(미리보기) 환경에서 fetch 오류가 날 경우 보여줄 임시 샘플 데이터입니다.
+                    source = `
+## First Birthday | 2024 Seoul
+### 2024
+아이의 첫 번째 생일, 화려한 파티보다는 우리 가족만의 조용한 시간을 기록했습니다. 
+햇살이 잘 드는 거실에서 아이가 가장 좋아하는 장난감과 함께한 오후입니다.
+
+![첫돌 가로사진](https://images.unsplash.com/photo-1511895426328-dc8714191300?q=80&w=1200&auto=format&fit=crop)
+![첫돌 세로사진1](https://images.unsplash.com/photo-1519689680058-324335c77eba?q=80&w=800&auto=format&fit=crop)
+![첫돌 세로사진2](https://images.unsplash.com/photo-1506869640319-a1a510f279d4?q=80&w=800&auto=format&fit=crop)
+
+## Weekend Getaway | 2023 Jeju Island
+### 2023
+아내와 함께한 제주도 주말 여행.
+복잡한 코드를 떠나 온전히 서로의 표정에 집중할 수 있었던 시간.
+필름 카메라 특유의 따뜻한 색감을 살려 작업했습니다.
+
+![제주 세로사진1](https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?q=80&w=800&auto=format&fit=crop)
+![제주 세로사진2](https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=800&auto=format&fit=crop)
+![제주 가로사진](https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?q=80&w=1200&auto=format&fit=crop)
+`;
+                }
+
+                document.getElementById('loading-indicator').style.display = 'none';
+                
+                const container = document.getElementById('portfolio-content');
+                const tempDiv = document.createElement('div');
+                tempDiv.innerHTML = marked.parse(source);
+
+                const h2s = tempDiv.querySelectorAll('h2');
+                h2s.forEach(h2 => {
+                    const text = h2.innerHTML;
+                    if (text.includes('|')) {
+                        const parts = text.split('|');
+                        h2.innerHTML = `${parts[0].trim()} <span class="block mt-1 md:mt-2 text-[0.8em] text-gray-400 font-normal tracking-wide">${parts[1].trim()}</span>`;
+                    }
+                });
+
+                const elements = Array.from(tempDiv.children);
+                let currentWork = null;
+                let workIndex = 0;
+
+                elements.forEach(el => {
+                    if (el.tagName === 'H2') {
+                        if (currentWork) {
+                            worksData.push(currentWork);
+                            workIndex++;
+                        }
+                        currentWork = { 
+                            id: workIndex, 
+                            titleHtml: el.innerHTML, 
+                            plainTitle: el.innerText.split('|')[0].trim(),
+                            yearHtml: '',
+                            descriptionHtml: '', 
+                            images: [] 
+                        };
+                    } else if (el.tagName === 'H3') {
+                        if (currentWork) {
+                            currentWork.yearHtml = el.innerHTML;
+                        }
+                    } else if (el.tagName === 'P' && !el.querySelector('img')) {
+                        if (currentWork) {
+                            currentWork.descriptionHtml += `<p class="mb-4">${el.innerHTML}</p>`;
+                        }
+                    } else if (el.tagName === 'P' && el.querySelector('img')) {
+                        if (currentWork) {
+                            const images = Array.from(el.querySelectorAll('img'));
+                            images.forEach(img => currentWork.images.push({
+                                src: img.src,
+                                alt: img.alt || currentWork.plainTitle
+                            }));
+                        }
+                    }
+                });
+                
+                if (currentWork) {
+                    worksData.push(currentWork);
+                }
+
+                container.innerHTML = '';
+                worksData.forEach(work => {
+                    const titleEl = document.createElement('h2');
+                    titleEl.innerHTML = work.titleHtml;
+                    container.appendChild(titleEl);
+
+                    if (work.yearHtml) {
+                        const yearEl = document.createElement('div');
+                        yearEl.className = 'text-[0.85rem] text-gray-400 mb-6 tracking-widest uppercase';
+                        yearEl.innerHTML = work.yearHtml;
+                        container.appendChild(yearEl);
+                    }
+
+                    if (work.images.length > 0) {
+                        const coverWrap = document.createElement('div');
+                        // 데스크탑 화면에서 이미지가 너무 크지 않도록 md:w-5/6, lg:w-3/4, xl:w-2/3 속성 추가
+                        coverWrap.className = 'w-full md:w-5/6 lg:w-3/4 xl:w-2/3 mb-24 md:mb-32 overflow-hidden cursor-pointer group relative bg-gray-100 animate-pulse-fast';
+                        coverWrap.style.minHeight = '300px';
+
+                        const coverImg = document.createElement('img');
+                        coverImg.src = work.images[0].src;
+                        coverImg.alt = work.images[0].alt;
+                        coverImg.className = 'w-full h-auto block transform transition-all duration-700 ease-out group-hover:scale-[1.03] opacity-0';
+                        coverImg.loading = 'lazy';
+                        coverImg.decoding = 'async';
+                        
+                        coverImg.onload = () => {
+                            coverWrap.classList.remove('animate-pulse-fast');
+                            coverWrap.style.minHeight = 'auto';
+                            coverImg.classList.remove('opacity-0');
+                            coverImg.classList.add('opacity-100');
+                        };
+                        
+                        coverWrap.appendChild(coverImg);
+                        
+                        coverWrap.addEventListener('click', () => {
+                            window.location.hash = `#work-${work.id}`;
+                        });
+                        
+                        container.appendChild(coverWrap);
+                    } else {
+                        const emptyBox = document.createElement('div');
+                        // 사진이 없을 때 나오는 빈 박스도 동일한 너비 비율을 가지도록 수정
+                        emptyBox.className = 'w-full md:w-5/6 lg:w-3/4 xl:w-2/3 h-32 bg-gray-50 flex items-center justify-center text-gray-400 text-sm mb-24 md:mb-32 cursor-pointer hover:bg-gray-100 transition';
+                        emptyBox.innerText = 'Click to view work details';
+                        emptyBox.addEventListener('click', () => {
+                            window.location.hash = `#work-${work.id}`;
+                        });
+                        container.appendChild(emptyBox);
+                    }
+                });
+
+                handleRoute();
+
+            } catch (error) {
+                console.error('Error loading works:', error);
+                document.getElementById('loading-indicator').innerText = "작업물을 불러오는데 실패했습니다. (works.md 파일을 확인해주세요)";
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            loadMarkdown();
+            window.addEventListener('hashchange', handleRoute);
+        });
+    </script>
+</body>
+</html>

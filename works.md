@@ -1,7 +1,7 @@
-## 01. 이음 | EEUM;Connection
+## 이음 | EEUM;Connection
 ### 2026
 
-시리즈 <이음(Connection; Eeum)>은 아내와 내가 부모라는 낯선 이름으로 건너가는, 그 위태롭고도 찬란한 ‘사이의 시간’에 대한 기록이다.
+시리즈 <이음(EEUM;Connection)>은 아내와 내가 부모라는 낯선 이름으로 건너가는, 그 위태롭고도 찬란한 ‘사이의 시간’에 대한 기록이다.
 
 임신의 설렘도 잠시, 예기치 못한 40일간의 입원은 우리의 일상을 멈춰 세웠다. 하지만 렌즈 너머로 본 병실의 아내는 두려움 속에서도 생명을 지켜내는 초연함을 잃지 않았다. 카메라조차 들 수 없었던 침묵과 불안의 시간마저도, 실은 우리 부부와 아기가 하나의 가족으로 단단히 이어지는 치열한 과정이었다.
 
@@ -9,15 +9,16 @@
 
 시리즈의 제목 <이음>은 이 사진 속 작은 주인공, 우리 아기의 이름이다. 이 흑백의 기록이 우리 가족의 내밀한 틈을 넘어, 사진을 마주하는 이들의 삶 속으로도 따뜻하게 이어지기를 바란다.
 
-The series *Connection (Eeum)* is a record of the precarious yet radiant 'time in-between' as my wife and I crossed into the unfamiliar territory of parenthood.
+The series *EEUM (;Connection)* is a record of the precarious yet radiant 'time in-between' as my wife and I crossed into the unfamiliar territory of parenthood.
 
 The excitement of pregnancy was momentarily paused when an unexpected 40-day hospitalization brought our daily lives to a halt. Yet, through the lens, my wife in her hospital bed never lost her transcendent resolve to protect the life inside her, even in the face of fear. Even those times of silence and anxiety, when I couldn't bring myself to lift the camera, were, in truth, a fierce process of our couple and our baby binding tightly together as one family.
 
 Finally, we met our child's first cry. The moment my wife, still bearing the swelling of labor, gazed at our newborn, I realized that the long gap of waiting had closed, and our worlds were now fully connected.
 
-The title of this series, *Eeum* (meaning 'connection' in Korean), is the name of the little protagonist in these photographs: our baby. I hope that this black-and-white chronicle extends beyond the intimate spaces of our family, forming a warm connection with the lives of everyone who views these images.
+The title of this series, *EEUM* (meaning 'connection' in Korean), is the name of the little protagonist in these photographs: our baby. I hope that this black-and-white chronicle extends beyond the intimate spaces of our family, forming a warm connection with the lives of everyone who views these images.
 
 
+![이음_01](./images/Eeum/eeum_01.jpg)
 ![이음_02](./images/Eeum/eeum_02.jpg)
 ![이음_03](./images/Eeum/eeum_03.jpg)
 ![이음_04](./images/Eeum/eeum_04.jpg)
@@ -28,9 +29,24 @@ The title of this series, *Eeum* (meaning 'connection' in Korean), is the name o
 ![이음_09](./images/Eeum/eeum_09.jpg)
 ![이음_10](./images/Eeum/eeum_10.jpg)
 ![이음_11](./images/Eeum/eeum_11.jpg)
-![이음_01](./images/Eeum/eeum_01.jpg)
+![이음_12](./images/Eeum/eeum_12.jpg)
+![이음_13](./images/Eeum/eeum_13.jpg)
+![이음_14](./images/Eeum/eeum_14.jpg)
+![이음_15](./images/Eeum/eeum_15.jpg)
+![이음_16](./images/Eeum/eeum_16.jpg)
+![이음_17](./images/Eeum/eeum_17.jpg)
+![이음_18](./images/Eeum/eeum_18.jpg)
+![이음_19](./images/Eeum/eeum_19.jpg)
+![이음_20](./images/Eeum/eeum_20.jpg)
+![이음_21](./images/Eeum/eeum_21.jpg)
+![이음_22](./images/Eeum/eeum_22.jpg)
+![이음_23](./images/Eeum/eeum_23.jpg)
+![이음_24](./images/Eeum/eeum_24.jpg)
+![이음_25](./images/Eeum/eeum_25.jpg)
+![이음_26](./images/Eeum/eeum_26.jpg)
+![이음_27](./images/Eeum/eeum_27.jpg)
 
-## 02. 걸음으로 쓴 이야기:남자들의 여행 | Written in Steps: Men on the Road
+## 걸음으로 쓴 이야기:남자들의 여행 | Written in Steps: Men on the Road
 ### 2024
 12월 첫째 주, 미뤄왔던 올해의 여름휴가를 사용하기로 했다.
 회사 일이 바빠서 여름휴가를 못 가고 있었지만, 더 늦었다간 일 년이 지나갈 것 같아서 12월 첫째 주에 휴가 신청을 했다.

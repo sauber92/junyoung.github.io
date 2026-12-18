@@ -91,11 +91,48 @@
 
         <section id="awards" class="max-w-7xl mx-auto pt-16 md:pt-20 border-t border-[#e5ddd0] mt-10 md:mt-20 pb-4">
             <h2 class="text-sm font-bold tracking-[0.2em] mb-6 md:mb-8">AWARDS</h2>
-            <a href="https://ndawards.net/winners-gallery/nd-awards-2026/non-professional/photojournalism-story/hm/25118/" target="_blank" rel="noopener noreferrer" class="block group max-w-3xl">
-                <p class="text-xs tracking-[0.25em] text-[#8a6d4b] mb-2">ND AWARDS 2026</p>
-                <p class="text-xl md:text-2xl font-light leading-snug group-hover:underline underline-offset-4 decoration-[#c9b896]">Honorable Mention — Non-professional Special: Photojournalism / Story</p>
-                <p class="text-gray-500 mt-2 font-light">Samik Green II Apartment: Urban Nomads <span class="text-[#8a6d4b]">↗</span></p>
-            </a>
+            <div class="flex flex-col sm:flex-row gap-8 md:gap-12 items-start max-w-4xl">
+                <a href="https://ndawards.net/winners-gallery/nd-awards-2026/non-professional/photojournalism-story/hm/25118/" target="_blank" rel="noopener noreferrer" class="shrink-0" aria-label="ND Awards 2026 Honorable Mention — view award page">
+                    <picture>
+                        <source srcset="./images/nd-awards-2026-honorable-mention-badge.webp" type="image/webp">
+                        <img src="./images/nd-awards-2026-honorable-mention-badge.png" alt="ND Awards 2026 Honorable Mention badge" class="w-32 md:w-40 h-auto drop-shadow-sm transition-transform duration-500 hover:scale-[1.03]" loading="lazy">
+                    </picture>
+                </a>
+                <div>
+                    <a href="https://ndawards.net/winners-gallery/nd-awards-2026/non-professional/photojournalism-story/hm/25118/" target="_blank" rel="noopener noreferrer" class="block group">
+                        <p class="text-xs tracking-[0.25em] text-[#8a6d4b] mb-2">ND AWARDS 2026</p>
+                        <p class="text-xl md:text-2xl font-light leading-snug group-hover:underline underline-offset-4 decoration-[#c9b896]">Honorable Mention — Non-professional Special: Photojournalism / Story</p>
+                        <p class="text-gray-500 mt-2 font-light">Samik Green II Apartment: Urban Nomads <span class="text-[#8a6d4b]">↗</span></p>
+                    </a>
+                    <div class="mt-8 flex items-start gap-5">
+                        <a href="./images/nd-awards-2026-certificate-junyoung-jung.pdf" target="_blank" rel="noopener noreferrer" class="shrink-0" aria-label="View ND Awards 2026 certificate (PDF)">
+                            <img src="./images/nd-awards-2026-certificate.jpg" alt="ND Awards 2026 Honorable Mention certificate for Junyoung Jung" class="w-24 md:w-28 h-auto border border-[#e5ddd0] shadow-sm transition-transform duration-500 hover:scale-[1.02]" loading="lazy">
+                        </a>
+                        <div class="pt-1">
+                            <p class="text-xs tracking-[0.25em] text-[#8a6d4b] mb-2">CERTIFICATE</p>
+                            <a href="./images/nd-awards-2026-certificate-junyoung-jung.pdf" target="_blank" rel="noopener noreferrer" class="text-sm md:text-base font-light underline decoration-[#c9b896] underline-offset-4 hover:text-[#8a6d4b] transition">View certificate (PDF) ↗</a>
+                            <p class="text-gray-500 text-sm mt-2 font-light">Issued 22 November 2026</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-8 md:gap-12 items-start max-w-4xl mt-14 md:mt-20 pt-10 md:pt-12 border-t border-[#e5ddd0]">
+                <div class="shrink-0 w-32 md:w-40">
+                    <p class="text-xs tracking-[0.25em] text-[#8a6d4b] leading-relaxed">FUJIFILM<br>PHOTOFESTA<br>2026</p>
+                </div>
+                <div>
+                    <a href="https://www.fujifilm-korea.co.kr/playwith/id/241" target="_blank" rel="noopener noreferrer" class="block group">
+                        <p class="text-xs tracking-[0.25em] text-[#8a6d4b] mb-2">후지필름 포토페스타 2026</p>
+                        <p class="text-xl md:text-2xl font-light leading-snug group-hover:underline underline-offset-4 decoration-[#c9b896]">‘천 개의 꿈 인터내셔널’ 시리즈부문 선정 및 그룹전시</p>
+                        <p class="text-gray-500 mt-2 font-light">시리즈부문 선정 15인 <span class="text-[#8a6d4b]">↗</span></p>
+                    </a>
+                    <p class="text-sm mt-4 font-light">
+                        <span class="text-gray-500">작품 — </span>
+                        <a href="#work-1" class="underline decoration-[#c9b896] underline-offset-4 hover:text-[#8a6d4b] transition">이음 | EEUM;Connection</a>
+                    </p>
+                </div>
+            </div>
         </section>
 
         <!-- Footer / About Section -->
@@ -211,9 +248,38 @@
             detailGallery.innerHTML = '';
 
             // 1. 헤더 (제목 및 설명) 렌더링
+            const isSamikWork = /Samik|삼익/.test(work.titleHtml);
+            const isEeumWork = /EEUM|이음/.test(work.titleHtml);
+            const eeumAwardHtml = isEeumWork ? `
+                <div class="mb-10 md:mb-12">
+                    <p class="text-xs tracking-[0.25em] text-[#8a6d4b] mb-1">후지필름 포토페스타 2026</p>
+                    <p class="text-base md:text-lg font-light leading-snug">‘천 개의 꿈 인터내셔널’ 시리즈부문 선정 및 그룹전시 (선정 15인)</p>
+                    <p class="text-sm mt-2 font-light">
+                        <a href="https://www.fujifilm-korea.co.kr/playwith/id/241" target="_blank" rel="noopener noreferrer" class="underline decoration-[#c9b896] underline-offset-4 hover:text-[#8a6d4b] transition">당선자 발표 ↗</a>
+                    </p>
+                </div>` : '';
+            const awardHtml = eeumAwardHtml + (isSamikWork ? `
+                <div class="flex items-center gap-5 md:gap-7 mb-10 md:mb-12">
+                    <a href="https://ndawards.net/winners-gallery/nd-awards-2026/non-professional/photojournalism-story/hm/25118/" target="_blank" rel="noopener noreferrer" class="shrink-0" aria-label="ND Awards 2026 Honorable Mention — view award page">
+                        <picture>
+                            <source srcset="./images/nd-awards-2026-honorable-mention-badge.webp" type="image/webp">
+                            <img src="./images/nd-awards-2026-honorable-mention-badge.png" alt="ND Awards 2026 Honorable Mention badge" class="w-20 md:w-24 h-auto drop-shadow-sm transition-transform duration-500 hover:scale-[1.03]">
+                        </picture>
+                    </a>
+                    <div>
+                        <p class="text-xs tracking-[0.25em] text-[#8a6d4b] mb-1">ND AWARDS 2026</p>
+                        <p class="text-base md:text-lg font-light leading-snug">Honorable Mention — Non-professional Special: Photojournalism / Story</p>
+                        <p class="text-sm mt-2 font-light">
+                            <a href="https://ndawards.net/winners-gallery/nd-awards-2026/non-professional/photojournalism-story/hm/25118/" target="_blank" rel="noopener noreferrer" class="underline decoration-[#c9b896] underline-offset-4 hover:text-[#8a6d4b] transition">Award page ↗</a>
+                            <span class="text-gray-300 mx-2">|</span>
+                            <a href="./images/nd-awards-2026-certificate-junyoung-jung.pdf" target="_blank" rel="noopener noreferrer" class="underline decoration-[#c9b896] underline-offset-4 hover:text-[#8a6d4b] transition">Certificate (PDF) ↗</a>
+                        </p>
+                    </div>
+                </div>` : '');
             detailHeader.innerHTML = `
                 <h3 class="text-2xl md:text-4xl font-bold uppercase tracking-widest mb-2 md:mb-4 leading-snug">${work.titleHtml}</h3>
                 ${work.yearHtml ? `<div class="text-sm tracking-widest text-gray-400 mb-8 md:mb-10 uppercase">${work.yearHtml}</div>` : '<div class="mb-6 md:mb-8"></div>'}
+                ${awardHtml}
                 ${work.descriptionHtml ? `<div class="text-base md:text-lg text-gray-600 leading-relaxed font-light break-keep space-y-4 max-w-3xl">${work.descriptionHtml}</div>` : ''}
             `;
 
@@ -388,7 +454,14 @@
                         };
                         
                         coverWrap.appendChild(coverImg);
-                        
+
+                        if (/Samik|삼익/.test(work.titleHtml)) {
+                            const badge = document.createElement('picture');
+                            badge.innerHTML = '<source srcset="./images/nd-awards-2026-honorable-mention-badge.webp" type="image/webp"><img src="./images/nd-awards-2026-honorable-mention-badge.png" alt="ND Awards 2026 Honorable Mention badge" class="w-full h-auto drop-shadow-md" loading="lazy">';
+                            badge.className = 'absolute bottom-4 right-4 md:bottom-6 md:right-6 w-20 md:w-24 pointer-events-none';
+                            coverWrap.appendChild(badge);
+                        }
+
                         coverWrap.addEventListener('click', () => {
                             window.location.hash = `#work-${work.id}`;
                         });

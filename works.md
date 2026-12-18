@@ -1,3 +1,27 @@
+## 삼익그린2차 아파트: 도시의 유목민 | Samik Green II Apartment: Urban Nomads
+### 2026
+
+**ND Awards 2026 — Non-professional Special: Photojournalism / Story, Honorable Mention**
+
+삼익그린2차는 1983년에 지어진 서울의 대단지 아파트로, 우리 가족이 2년간 전세로 살았던 집이다. 재건축 기대감으로 이미 비싼 서울에서도 가격이 치솟았고, 전세금마저 감당할 수 없게 되어 결국 떠나야 했다.
+
+이 연작은 서울의 부동산 현실 속에서 유목민처럼 떠돌 수밖에 없는 젊은 가족들의 상징이다. 사진 속 아내는 짐 가득한 유모차 옆에서 갓 태어난 딸을 안고 멍하니 서 있다. 그 표정에는 내 집이 없다는 슬픔과, 이 시대의 가혹한 현실에 대한 우리 세대의 조용한 분노가 담겨 있다.
+
+Samik Green II is a large apartment complex in Seoul built in 1983, where my family has lived on a lease for two years. Prices are already skyrocketing even in the priciest city of Seoul because people expect these old buildings to be rebuilt into new, high-end apartments. With lease prices soaring, we can no longer afford to stay.
+
+This photo series is a symbol of young families who are forced to wander like nomads due to Seoul's crazy real estate market. In these photos, my wife stands with a blank look while holding our newborn daughter next to a stroller full of our belongings. Her face captures the deep sadness of not owning a home and our generation's quiet resentment toward the harsh reality of this era.
+
+![삼익그린2차_01](./images/SamikGreen/samik_01.jpg)
+![삼익그린2차_02](./images/SamikGreen/samik_02.jpg)
+![삼익그린2차_03](./images/SamikGreen/samik_03.jpg)
+![삼익그린2차_04](./images/SamikGreen/samik_04.jpg)
+![삼익그린2차_05](./images/SamikGreen/samik_05.jpg)
+![삼익그린2차_06](./images/SamikGreen/samik_06.jpg)
+![삼익그린2차_07](./images/SamikGreen/samik_07.jpg)
+![삼익그린2차_08](./images/SamikGreen/samik_08.jpg)
+![삼익그린2차_09](./images/SamikGreen/samik_09.jpg)
+![삼익그린2차_10](./images/SamikGreen/samik_10.jpg)
+
 ## 이음 | EEUM;Connection
 ### 2026
 
